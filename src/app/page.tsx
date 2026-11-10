@@ -1,95 +1,58 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
+import CourseCard from "@/components/CourseCard";
+import FilterForm from "@/components/FilterForm";
+import { PRICE_BANDS, cities, countries, filterCourses, getAllCourses, parseFilters, priceFromUsd } from "@/lib/courses";
+import { DIFFICULTIES } from "@/lib/types";
 
-export default function Home() {
+type SearchParams = Promise<Record<string, string | string[] | undefined>>;
+
+export default async function Home({ searchParams }: { searchParams: SearchParams }) {
+  const params = await searchParams;
+  const filters = parseFilters(params);
+  const all = getAllCourses();
+  const results = filterCourses(all, filters).sort(
+    (a, b) => (priceFromUsd(a) ?? Infinity) - (priceFromUsd(b) ?? Infinity),
+  );
+
+  const values: Record<string, string> = {};
+  for (const [k, v] of Object.entries(filters)) {
+    if (v === undefined || v === false) continue;
+    values[k] = v === true ? "1" : String(v);
+  }
+  const hasFilters = Object.keys(values).length > 0;
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol>
-          <li>
-            Get started by editing <code>src/app/page.tsx</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <>
+      <h1>Find a golf course anywhere in the world</h1>
+      <p className="muted">Compare green fees, club rental, access rules and nearby hotels.</p>
 
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.secondary}
-          >
-            Read our docs
-          </a>
+      <FilterForm
+        values={values}
+        countries={countries(all)}
+        cities={cities(all, filters.country)}
+        difficulties={DIFFICULTIES}
+        priceBands={PRICE_BANDS.map((b) => ({ value: b.id, label: b.label }))}
+      />
+
+      <div className="results-bar">
+        <strong>
+          {results.length} {results.length === 1 ? "course" : "courses"}
+        </strong>
+        {hasFilters && <Link href="/">Clear filters</Link>}
+      </div>
+
+      {results.length ? (
+        <div className="grid">
+          {results.map((c) => (
+            <CourseCard key={c.id} course={c} />
+          ))}
         </div>
-      </main>
-      <footer className={styles.footer}>
-        <a
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      ) : (
+        <div className="empty">
+          <p>No courses match these filters.</p>
+          <p className="muted">Try a different city or remove a filter.</p>
+        </div>
+      )}
+    </>
   );
 }
