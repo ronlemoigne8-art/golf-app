@@ -19,7 +19,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </header>
         <main className="container">{children}</main>
         <footer className="site-footer">
-          Sample data for development. Prices and details are approximate and not yet verified.
+          Courses in the Comunidad de Madrid, from OpenStreetMap (December 2026). Prices, club rental and other details will come from golfers. Maps and course data: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL).
         </footer>
       </body>
     </html>

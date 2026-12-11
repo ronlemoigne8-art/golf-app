@@ -1,0 +1,651 @@
+[
+  {
+    "id": "asociacion-de-golf-villa-de-el-escorial-way-231088313",
+    "name": "Asociación de Golf Villa de El Escorial",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "El Escorial",
+    "address": "Crta. M600 De Valdemorillo a El Escorial, 28280 El Escorial",
+    "lat": 40.55256,
+    "lng": -4.11804,
+    "holes": 9,
+    "par": 29,
+    "price": null,
+    "nearestHotel": {
+      "name": "El Duque",
+      "distanceKm": 4.1
+    },
+    "phone": "+34 639359921",
+    "website": "https://golfvillaescorial.jimdo.com/",
+    "source": "openstreetmap",
+    "osmId": "way/231088313"
+  },
+  {
+    "id": "campo-de-golf-club-deportivo-somontes-way-1208445686",
+    "name": "Campo de Golf Club Deportivo Somontes",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.49431,
+    "lng": -3.75775,
+    "price": null,
+    "nearestHotel": {
+      "name": "Eurostars Monte Real",
+      "distanceKm": 2.5
+    },
+    "source": "openstreetmap",
+    "osmId": "way/1208445686"
+  },
+  {
+    "id": "campo-de-golf-el-estudiante-way-225046353",
+    "name": "Campo de Golf El Estudiante",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.52123,
+    "lng": -3.59602,
+    "price": null,
+    "nearestHotel": {
+      "name": "Trabajo de Goma",
+      "distanceKm": 2.4
+    },
+    "source": "openstreetmap",
+    "osmId": "way/225046353"
+  },
+  {
+    "id": "campo-de-golf-el-robledal-way-203307740",
+    "name": "Campo de Golf El Robledal",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.44205,
+    "lng": -3.27221,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hostal El Val",
+      "distanceKm": 7.9
+    },
+    "source": "openstreetmap",
+    "osmId": "way/203307740"
+  },
+  {
+    "id": "campo-de-golf-santander-way-29254617",
+    "name": "Campo de Golf Santander",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.39178,
+    "lng": -3.86473,
+    "price": null,
+    "access": "members-only",
+    "nearestHotel": {
+      "name": "Hotel - Residencia",
+      "distanceKm": 0.7
+    },
+    "source": "openstreetmap",
+    "osmId": "way/29254617"
+  },
+  {
+    "id": "campo-practicas-way-357563647",
+    "name": "Campo prácticas",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.45007,
+    "lng": -3.74717,
+    "price": null,
+    "nearestHotel": {
+      "name": "Casa del Aviador",
+      "distanceKm": 2.8
+    },
+    "source": "openstreetmap",
+    "osmId": "way/357563647"
+  },
+  {
+    "id": "centro-de-tecnificacion-de-golf-pitch-putt-way-30727898",
+    "name": "Centro de Tecnificacion de Golf Pitch & Putt",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Madrid",
+    "address": "Ctra del Pardo, 28035 Madrid",
+    "lat": 40.46707,
+    "lng": -3.75231,
+    "price": null,
+    "nearestHotel": {
+      "name": "Eurostars Monte Real",
+      "distanceKm": 1.2
+    },
+    "phone": "+34 91 376 87 70",
+    "website": "https://fedgolfmadrid.com/centrotecnificacion",
+    "source": "openstreetmap",
+    "osmId": "way/30727898"
+  },
+  {
+    "id": "centro-nacional-de-golf-de-la-real-federacion-espanola-de-golf-way-30750432",
+    "name": "Centro Nacional de Golf de la Real Federación Española de Golf",
+    "club": "Real Federación Española de Golf",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "Avenida de Arroyo del Monte 5, 28035",
+    "lat": 40.48701,
+    "lng": -3.7375,
+    "holes": 18,
+    "par": 72,
+    "price": null,
+    "nearestHotel": {
+      "name": "Eurostars Monte Real",
+      "distanceKm": 1.4
+    },
+    "phone": "+34 913 76 90 60",
+    "website": "https://www.centronacionalgolf.com/",
+    "source": "openstreetmap",
+    "osmId": "way/30750432"
+  },
+  {
+    "id": "club-de-campo-villa-de-madrid-relation-14612",
+    "name": "Club de Campo Villa de Madrid",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.44799,
+    "lng": -3.74544,
+    "holes": 36,
+    "price": null,
+    "nearestHotel": {
+      "name": "Casa del Aviador",
+      "distanceKm": 2.6
+    },
+    "phone": "+34 915 50 20 10",
+    "website": "https://www.ccvm.es/",
+    "source": "openstreetmap",
+    "osmId": "relation/14612"
+  },
+  {
+    "id": "club-de-campo-y-deportes-golf-scratch-way-28307854",
+    "name": "Club de Campo y Deportes Golf Scratch",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "San Sebastián de Los Reyes",
+    "address": "Isla Graciosa, 28700 San Sebastián de Los Reyes",
+    "lat": 40.56967,
+    "lng": -3.60612,
+    "holes": 9,
+    "par": 27,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel SB Express Madrid Norte",
+      "distanceKm": 1.4
+    },
+    "phone": "+34 91 6637032",
+    "source": "openstreetmap",
+    "osmId": "way/28307854"
+  },
+  {
+    "id": "club-de-golf-aranjuez-way-1118501733",
+    "name": "Club de Golf Aranjuez",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.04057,
+    "lng": -3.56794,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Jardín de Aranjuez",
+      "distanceKm": 2.9
+    },
+    "source": "openstreetmap",
+    "osmId": "way/1118501733"
+  },
+  {
+    "id": "club-de-golf-de-la-base-aerea-de-torrejon-de-ardoz-way-34908901",
+    "name": "Club de Golf de la Base Aérea de Torrejón de Ardoz",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.4843,
+    "lng": -3.42376,
+    "holes": 18,
+    "par": 71,
+    "price": null,
+    "nearestHotel": {
+      "name": "Isla de la Garena",
+      "distanceKm": 1.9
+    },
+    "phone": "+34 91 660 37 10",
+    "website": "http://www.ejercitodelaire.mde.es/EA/Golf_Torrejon/en",
+    "source": "openstreetmap",
+    "osmId": "way/34908901"
+  },
+  {
+    "id": "club-de-golf-el-bosque-relation-1345525",
+    "name": "Club de golf El Bosque",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.38444,
+    "lng": -3.94192,
+    "price": null,
+    "nearestHotel": {
+      "name": "The Crib",
+      "distanceKm": 1.3
+    },
+    "source": "openstreetmap",
+    "osmId": "relation/1345525"
+  },
+  {
+    "id": "club-de-golf-jardin-de-aranjuez-relation-3324029",
+    "name": "Club de Golf Jardín de Aranjuez",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Aranjuez",
+    "address": "Calle Segovia 2, 28300 Aranjuez",
+    "lat": 40.05982,
+    "lng": -3.5965,
+    "holes": 18,
+    "par": 72,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Occidental Aranjuez",
+      "distanceKm": 0.7
+    },
+    "phone": "+34 911349144; +34 678973421",
+    "website": "http://clubgolfjardinaranjuez.es",
+    "source": "openstreetmap",
+    "osmId": "relation/3324029"
+  },
+  {
+    "id": "club-de-golf-la-dehesa-way-24767877",
+    "name": "Club de Golf La Dehesa",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Villanueva de la Cañada",
+    "address": "Avenida de la Universidad 10, 28691 Villanueva de la Cañada",
+    "lat": 40.45464,
+    "lng": -3.98273,
+    "holes": 18,
+    "par": 72,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Don Ángel II",
+      "distanceKm": 1.9
+    },
+    "phone": "+34 918157022",
+    "website": "https://www.golfladehesa.es/",
+    "source": "openstreetmap",
+    "osmId": "way/24767877"
+  },
+  {
+    "id": "club-de-golf-la-moraleja-way-216613583",
+    "name": "Club de Golf La Moraleja",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.60221,
+    "lng": -3.56724,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Algete Sotohostel",
+      "distanceKm": 3.9
+    },
+    "source": "openstreetmap",
+    "osmId": "way/216613583"
+  },
+  {
+    "id": "el-encin-golf-way-183372424",
+    "name": "El Encín Golf",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Alcalá de Henares",
+    "address": "Autovía A2 Salida 35 Km 35.6, 28805 Alcalá de Henares",
+    "lat": 40.52068,
+    "lng": -3.3123,
+    "holes": 18,
+    "par": 72,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Encin Golf",
+      "distanceKm": 0.2
+    },
+    "phone": "+34 91 830 70 69",
+    "website": "http://encingolf.com/",
+    "source": "openstreetmap",
+    "osmId": "way/183372424"
+  },
+  {
+    "id": "forus-golf-las-rejas-way-25057302",
+    "name": "Forus Golf Las Rejas",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Majadahonda",
+    "address": "Calle de Isaac Albéniz 77, 28023 Majadahonda",
+    "lat": 40.44501,
+    "lng": -3.86966,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Majadahonda",
+      "distanceKm": 1.5
+    },
+    "phone": "+34 607 756 072",
+    "website": "https://golflasrejas.forus.es/",
+    "source": "openstreetmap",
+    "osmId": "way/25057302"
+  },
+  {
+    "id": "golf-centro-deportivo-barberan-way-28226111",
+    "name": "Golf Centro Deportivo Barberán",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Cuatro Vientos-Madrid",
+    "address": "Ctra. de Extremadura, 28024 Cuatro Vientos-Madrid",
+    "lat": 40.36881,
+    "lng": -3.79825,
+    "holes": 9,
+    "par": 36,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel ibis Madrid Alcorcón Tresaguas",
+      "distanceKm": 2.4
+    },
+    "phone": "+34 91 509 11 40",
+    "source": "openstreetmap",
+    "osmId": "way/28226111"
+  },
+  {
+    "id": "golf-la-moraleja-1-way-28348461",
+    "name": "Golf La Moraleja 1",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Alcobendas",
+    "address": "Pº Marquesa Viuda de Aldama 50, 28109 Alcobendas",
+    "lat": 40.51851,
+    "lng": -3.61339,
+    "holes": 18,
+    "par": 72,
+    "price": null,
+    "nearestHotel": {
+      "name": "Trabajo de Goma",
+      "distanceKm": 1.8
+    },
+    "phone": "+34916500700",
+    "website": "http://www.golflamoraleja.com/",
+    "source": "openstreetmap",
+    "osmId": "way/28348461"
+  },
+  {
+    "id": "golf-la-moraleja-2-way-28348916",
+    "name": "Golf La Moraleja 2",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Madrid",
+    "address": "Camino Viejo del Cura 1-100, 28055 Madrid",
+    "lat": 40.50486,
+    "lng": -3.62435,
+    "holes": 18,
+    "par": 72,
+    "price": null,
+    "nearestHotel": {
+      "name": "INNSiDE Meliá Madrid Valdebebas",
+      "distanceKm": 2.1
+    },
+    "phone": "+34916500700",
+    "website": "http://www.golflamoraleja.com",
+    "source": "openstreetmap",
+    "osmId": "way/28348916"
+  },
+  {
+    "id": "golf-la-penuela-node-7133162556",
+    "name": "Golf La Peñuela",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.82695,
+    "lng": -3.62107,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Mavi",
+      "distanceKm": 3.3
+    },
+    "source": "openstreetmap",
+    "osmId": "node/7133162556"
+  },
+  {
+    "id": "golf-negralejo-way-33548666",
+    "name": "Golf Negralejo",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Rivas Vaciamadrid",
+    "address": "Carretera de San Fernando de Henares a Mejorada, 28522 Rivas Vaciamadrid",
+    "lat": 40.4078,
+    "lng": -3.51327,
+    "price": null,
+    "nearestHotel": {
+      "name": "Travelodge Madrid Coslada Aeropuerto",
+      "distanceKm": 4.6
+    },
+    "phone": "+34 916690422",
+    "website": "https://golfnegralejo.com/",
+    "source": "openstreetmap",
+    "osmId": "way/33548666"
+  },
+  {
+    "id": "golf-olivar-de-la-hinojosa-way-4519198",
+    "name": "Golf Olivar de la Hinojosa",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.46602,
+    "lng": -3.60339,
+    "price": null,
+    "nearestHotel": {
+      "name": "Novotel Campo de las Naciones",
+      "distanceKm": 1.1
+    },
+    "source": "openstreetmap",
+    "osmId": "way/4519198"
+  },
+  {
+    "id": "golf-park-madrid-relation-3329293",
+    "name": "Golf Park Madrid",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Alcobendas",
+    "address": "Avenida de Europa 10, 28108 Alcobendas",
+    "lat": 40.5174,
+    "lng": -3.65963,
+    "holes": 9,
+    "par": 27,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel La Moraleja Apartamentos",
+      "distanceKm": 0.4
+    },
+    "phone": "+34 91 661 44 44",
+    "website": "https://www.golfpark.es/index2.html",
+    "source": "openstreetmap",
+    "osmId": "relation/3329293"
+  },
+  {
+    "id": "golf-rustico-club-de-golf-pozuelo-way-23599363",
+    "name": "Golf rústico - Club de Golf Pozuelo",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.44254,
+    "lng": -3.77654,
+    "price": null,
+    "nearestHotel": {
+      "name": "AC Hotel",
+      "distanceKm": 2.5
+    },
+    "source": "openstreetmap",
+    "osmId": "way/23599363"
+  },
+  {
+    "id": "jarama-race-club-way-28262254",
+    "name": "Jarama RACE Club",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "San Sebastián de los Reyes",
+    "address": "28707 San Sebastián de los Reyes",
+    "lat": 40.62744,
+    "lng": -3.60155,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Juaneca",
+      "distanceKm": 2.3
+    },
+    "phone": "+34 916 57 00 11",
+    "website": "https://www.race.es/complejo-deportivo",
+    "source": "openstreetmap",
+    "osmId": "way/28262254"
+  },
+  {
+    "id": "la-finca-golf-los-lagos-campo-de-golf-way-282754140",
+    "name": "La Finca Golf Los Lagos - Campo de Golf",
+    "club": "La Finca Real State",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.40259,
+    "lng": -3.79974,
+    "price": null,
+    "nearestHotel": {
+      "name": "Eurostars i-Hotel",
+      "distanceKm": 0.7
+    },
+    "source": "openstreetmap",
+    "osmId": "way/282754140"
+  },
+  {
+    "id": "nuevo-club-de-golf-de-madrid-way-28246745",
+    "name": "Nuevo Club de Golf de Madrid",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Las Matas-Madrid",
+    "address": "Ctra. de la Coruña, 28290 Las Matas-Madrid",
+    "lat": 40.54228,
+    "lng": -3.91755,
+    "holes": 18,
+    "par": 70,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel B&B Las Rozas",
+      "distanceKm": 1.9
+    },
+    "phone": "+34 91 6300820",
+    "website": "http://www.ncgm.es/",
+    "source": "openstreetmap",
+    "osmId": "way/28246745"
+  },
+  {
+    "id": "real-club-de-golf-la-herreria-way-61456526",
+    "name": "Real Club de Golf La Herrería",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "Carretera de Robledo de Chavela 100, 28200",
+    "lat": 40.58059,
+    "lng": -4.15814,
+    "holes": 18,
+    "par": 71,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel De Martin",
+      "distanceKm": 1.4
+    },
+    "phone": "+34 918 905 111; +34 918 907 040",
+    "website": "https://golfmadridlaherreria.com/",
+    "source": "openstreetmap",
+    "osmId": "way/61456526"
+  },
+  {
+    "id": "real-club-de-la-puerta-de-hierro-way-4378214",
+    "name": "Real Club de la Puerta de Hierro",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.46429,
+    "lng": -3.73978,
+    "price": null,
+    "nearestHotel": {
+      "name": "Eurostars Monte Real",
+      "distanceKm": 1.2
+    },
+    "source": "openstreetmap",
+    "osmId": "way/4378214"
+  },
+  {
+    "id": "real-sociedad-hipica-espanola-club-de-campo-way-27867330",
+    "name": "Real Sociedad Hípica Española Club de Campo",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "San Sebastian de los Reyes",
+    "address": "Carretera de Burgos, 28709 San Sebastian de los Reyes",
+    "lat": 40.60769,
+    "lng": -3.59202,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Juaneca",
+      "distanceKm": 4.5
+    },
+    "phone": "+34 91 657 1018",
+    "website": "https://www.rshecc.es/",
+    "source": "openstreetmap",
+    "osmId": "way/27867330"
+  },
+  {
+    "id": "retamares-casino-club-de-golf-way-28243998",
+    "name": "Retamares Casino Club de Golf",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Valdeolmos-Alalpardo",
+    "address": "Ctra. Algete-Alalpardo, 28130 Valdeolmos-Alalpardo",
+    "lat": 40.60909,
+    "lng": -3.46809,
+    "holes": 18,
+    "par": 72,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hotel Asador Algete",
+      "distanceKm": 2.7
+    },
+    "phone": "+34 916 202 540",
+    "website": "https://www.golfretamares.com/",
+    "source": "openstreetmap",
+    "osmId": "way/28243998"
+  },
+  {
+    "id": "zona-de-cross-way-238423930",
+    "name": "Zona de Cross",
+    "country": "Spain",
+    "region": "Comunidad de Madrid",
+    "city": "Comunidad de Madrid",
+    "address": "",
+    "lat": 40.4738,
+    "lng": -3.93878,
+    "price": null,
+    "nearestHotel": {
+      "name": "Hostal Doña Isabel",
+      "distanceKm": 5.3
+    },
+    "website": "https://www.ucjc.edu/en/index.php/el-campus/sporting-facilities-and-multimedia-classrooms/",
+    "source": "openstreetmap",
+    "osmId": "way/238423930"
+  }
+]
