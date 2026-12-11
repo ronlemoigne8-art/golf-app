@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { priceLabel } from "@/components/CourseCard";
+import { holesLabel, priceLabel } from "@/components/CourseCard";
 import { getAllCourses, getCourse } from "@/lib/courses";
 import { ACCESS_LABELS } from "@/lib/types";
 
@@ -18,7 +18,10 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return { title: course ? `${course.name}, ${course.city} · Golf Course Finder` : "Course not found" };
 }
 
-function season(months: number[]): string {
+const UNKNOWN = "Not known yet";
+
+function season(months?: number[]): string {
+  if (!months?.length) return UNKNOWN;
   if (months.length === 12) return "All year";
   return months.map((m) => MONTHS[m - 1]).join(", ");
 }
@@ -39,14 +42,14 @@ export default async function CoursePage({ params }: { params: Params }) {
       <div className="detail-head">
         <h1>{course.name}</h1>
         <div className="muted">
-          {course.club} · {course.city}, {course.region}, {course.country}
+          {course.club && <>{course.club} · </>}{course.city}, {course.region}, {course.country}
         </div>
         <div className="badges">
-          <span className="badge">{course.difficulty}</span>
+          {course.difficulty && <span className="badge">{course.difficulty}</span>}
           <span className={course.access === "public" ? "badge" : "badge warn"}>{ACCESS_LABELS[course.access]}</span>
-          {course.clubRental.available && <span className="badge">Club rental</span>}
+          {course.clubRental?.available && <span className="badge">Club rental</span>}
         </div>
-        <p>{course.description}</p>
+        {course.description && <p>{course.description}</p>}
       </div>
 
       <div className="detail-grid">
@@ -65,12 +68,14 @@ export default async function CoursePage({ params }: { params: Params }) {
             <dt>Green fee</dt><dd>{priceLabel(course)}</dd>
             <dt>Access</dt><dd>{ACCESS_LABELS[course.access]}</dd>
             <dt>Club rental</dt>
-            <dd>{course.clubRental.available ? `Yes${course.clubRental.price ? `, about ${course.clubRental.price}` : ""}` : "No"}</dd>
-            <dt>Holes</dt><dd>{course.holes} (par {course.par})</dd>
+            <dd>{!course.clubRental ? UNKNOWN : course.clubRental.available ? `Yes${course.clubRental.price ? `, about ${course.clubRental.price}` : ""}` : "No"}</dd>
+            <dt>Holes</dt><dd>{holesLabel(course)}</dd>
             <dt>Season</dt><dd>{season(course.openMonths)}</dd>
-            <dt>Address</dt><dd>{course.address}</dd>
-            <dt>Getting there</dt><dd>{course.howToGetThere}</dd>
-            <dt>Nearest hotel</dt><dd>{course.nearestHotel.name} ({course.nearestHotel.distanceKm} km)</dd>
+            <dt>Address</dt><dd>{course.address || UNKNOWN}</dd>
+            <dt>Getting there</dt><dd>{course.howToGetThere ?? UNKNOWN}</dd>
+            <dt>Nearest hotel</dt><dd>{course.nearestHotel ? `${course.nearestHotel.name} (${course.nearestHotel.distanceKm} km)` : UNKNOWN}</dd>
+            {course.phone && <><dt>Phone</dt><dd>{course.phone}</dd></>}
+            {course.website && <><dt>Website</dt><dd><a href={course.website} target="_blank" rel="noopener noreferrer">{course.website.replace(/^https?:\/\//, "")}</a></dd></>}
           </dl>
         </section>
 

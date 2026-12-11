@@ -51,7 +51,7 @@ export function filterCourses(all: Course[], f: CourseFilters): Course[] {
 
   return all.filter((c) => {
     if (terms.length) {
-      const haystack = normalize([c.name, c.club, c.city, c.region, c.country].join(" "));
+      const haystack = normalize([c.name, c.club ?? "", c.city, c.region, c.country].join(" "));
       if (!terms.every((t) => haystack.includes(t))) return false;
     }
     if (f.country && c.country !== f.country) return false;
@@ -63,8 +63,8 @@ export function filterCourses(all: Course[], f: CourseFilters): Course[] {
     }
     if (f.membership === "no" && needsMembership(c.access)) return false;
     if (f.membership === "yes" && !needsMembership(c.access)) return false;
-    if (f.rental && !c.clubRental.available) return false;
-    if (f.month && !c.openMonths.includes(f.month)) return false;
+    if (f.rental && !c.clubRental?.available) return false;
+    if (f.month && !c.openMonths?.includes(f.month)) return false;
     return true;
   });
 }
