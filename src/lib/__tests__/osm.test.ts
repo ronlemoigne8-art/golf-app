@@ -58,6 +58,11 @@ describe("osmToCourse", () => {
     expect(c.city).toBe("Comunidad de Madrid");
   });
 
+  it("ignores an operator that is really an email, web address or phone number", () => {
+    expect(osmToCourse(polygon("P&P", { operator: "escuela@example.org" }), where)!.club).toBeUndefined();
+    expect(osmToCourse(polygon("La Dehesa", { operator: "+34 918157022" }), where)!.club).toBeUndefined();
+  });
+
   it("reads holes from golf:course and only trusts explicit access tags", () => {
     const c = osmToCourse(polygon("Golf Park", { "golf:course": "9_hole", "golf:par": "27", access: "yes" }), where)!;
     expect(c).toMatchObject({ holes: 9, par: 27, access: "public" });

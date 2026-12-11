@@ -12,7 +12,8 @@ npm test        # filter logic tests
 
 ## Where things are
 
-- `data/courses.json`: sample courses (hand-entered, approximate, not verified)
+- `data/courses-madrid.json`: real courses in the Comunidad de Madrid, imported from OpenStreetMap (see `scripts/import-osm.README.md`)
+- `data/courses-sample.json`: 25 hand-entered sample courses, used by the tests
 - `src/lib/courses.ts`: search and filter logic
 - `src/app/page.tsx`: search page; filters live in the URL so results can be shared
 - `src/app/courses/[id]/page.tsx`: course page

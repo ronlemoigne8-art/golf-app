@@ -1,4 +1,6 @@
-import data from "../../data/courses.json";
+// Real courses imported from OpenStreetMap (see scripts/import-osm.README.md).
+// data/courses-sample.json keeps the 25 hand-typed courses for tests.
+import data from "../../data/courses-madrid.json";
 import { toUsd } from "./money";
 import type { Access, Course, Difficulty } from "./types";
 

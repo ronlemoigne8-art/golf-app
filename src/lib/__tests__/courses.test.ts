@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
+import sample from "../../../data/courses-sample.json";
 import { cities, filterCourses, getAllCourses, parseFilters, priceFromUsd } from "../courses";
+import type { Course } from "../types";
 
-const all = getAllCourses();
+const all = sample as Course[];
 const ids = (f: Parameters<typeof filterCourses>[1]) => filterCourses(all, f).map((c) => c.id);
 
 describe("filterCourses", () => {
@@ -56,5 +58,20 @@ describe("parseFilters", () => {
 describe("cities", () => {
   it("limits cities to the chosen country", () => {
     expect(cities(all, "Canada")).toEqual(["Banff", "Inverness"]);
+  });
+});
+
+describe("getAllCourses", () => {
+  it("serves the imported Madrid courses, all credited to OpenStreetMap", () => {
+    const real = getAllCourses();
+    expect(real.length).toBeGreaterThan(30);
+    expect(real.every((c) => c.source === "openstreetmap" && c.country === "Spain")).toBe(true);
+    expect(new Set(real.map((c) => c.id)).size).toBe(real.length);
+  });
+
+  it("keeps courses with unknown access when filtering for no membership", () => {
+    const real = getAllCourses();
+    const open = filterCourses(real, { membership: "no" });
+    expect(open.length).toBe(real.filter((c) => c.access !== "members-only").length);
   });
 });

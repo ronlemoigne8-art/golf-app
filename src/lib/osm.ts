@@ -106,6 +106,12 @@ function access(tags: OsmFeature["properties"]): Access | undefined {
   return undefined;
 }
 
+/** The operator, unless mappers put an email, web address or phone number there by mistake. */
+function clubName(tags: OsmFeature["properties"]): string | undefined {
+  const op = str(tags.operator);
+  return op && !/@|https?:\/\/|www\./i.test(op) && !/^[+\d\s().-]+$/.test(op) ? op : undefined;
+}
+
 /** Holes from "holes"/"golf:holes", or from OSM's usual golf:course=18_hole style. */
 function holes(tags: OsmFeature["properties"]): number | undefined {
   return int(tags.holes) ?? int(tags["golf:holes"]) ?? int(str(tags["golf:course"])?.match(/^(\d+)_hole$/)?.[1]);
@@ -134,7 +140,7 @@ export function osmToCourse(f: OsmFeature, where: Region, hotels: Hotel[] = []):
   return {
     id: `${slug(name)}-${slug(id ?? `${point.lat}-${point.lng}`)}`,
     name,
-    club: str(tags.operator),
+    club: clubName(tags),
     country: where.country,
     region: where.region,
     city: str(tags["addr:city"]) ?? where.region,
