@@ -46,7 +46,7 @@ export default async function CoursePage({ params }: { params: Params }) {
         </div>
         <div className="badges">
           {course.difficulty && <span className="badge">{course.difficulty}</span>}
-          <span className={course.access === "public" ? "badge" : "badge warn"}>{ACCESS_LABELS[course.access]}</span>
+          {course.access && <span className={course.access === "public" ? "badge" : "badge warn"}>{ACCESS_LABELS[course.access]}</span>}
           {course.clubRental?.available && <span className="badge">Club rental</span>}
         </div>
         {course.description && <p>{course.description}</p>}
@@ -66,7 +66,7 @@ export default async function CoursePage({ params }: { params: Params }) {
           <h2>Course details</h2>
           <dl className="facts">
             <dt>Green fee</dt><dd>{priceLabel(course)}</dd>
-            <dt>Access</dt><dd>{ACCESS_LABELS[course.access]}</dd>
+            <dt>Access</dt><dd>{course.access ? ACCESS_LABELS[course.access] : UNKNOWN}</dd>
             <dt>Club rental</dt>
             <dd>{!course.clubRental ? UNKNOWN : course.clubRental.available ? `Yes${course.clubRental.price ? `, about ${course.clubRental.price}` : ""}` : "No"}</dd>
             <dt>Holes</dt><dd>{holesLabel(course)}</dd>

@@ -29,7 +29,7 @@ export default function CourseCard({ course }: { course: Course }) {
       <div className="badges">
         {course.difficulty && <span className="badge">{course.difficulty}</span>}
         {course.holes && <span className="badge">{holesLabel(course)}</span>}
-        <span className={course.access === "public" ? "badge" : "badge warn"}>{ACCESS_LABELS[course.access]}</span>
+        {course.access && <span className={course.access === "public" ? "badge" : "badge warn"}>{ACCESS_LABELS[course.access]}</span>}
         {course.clubRental?.available && <span className="badge">Club rental</span>}
       </div>
     </Link>

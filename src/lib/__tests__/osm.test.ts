@@ -45,7 +45,7 @@ describe("osmToCourse", () => {
       club: "Ayuntamiento de Madrid",
       city: "Madrid",
       address: "Carretera de Castilla 2, 28040 Madrid",
-      holes: 18, par: 72, access: "public", price: null,
+      holes: 18, par: 72, access: undefined, price: null,
       source: "openstreetmap", osmId: "way/4242",
     });
   });
@@ -56,6 +56,12 @@ describe("osmToCourse", () => {
     expect(c.holes).toBeUndefined();
     expect(c.clubRental).toBeUndefined();
     expect(c.city).toBe("Comunidad de Madrid");
+  });
+
+  it("reads holes from golf:course and only trusts explicit access tags", () => {
+    const c = osmToCourse(polygon("Golf Park", { "golf:course": "9_hole", "golf:par": "27", access: "yes" }), where)!;
+    expect(c).toMatchObject({ holes: 9, par: 27, access: "public" });
+    expect(osmToCourse(polygon("Club de Campo", { "golf:course": "36_hole", "golf:par": "71 + 71" }), where)).toMatchObject({ holes: 36, par: undefined });
   });
 
   it("skips unnamed courses, driving ranges and closed courses", () => {

@@ -97,11 +97,18 @@ function osmId(f: OsmFeature): string | undefined {
   return str(f.id);
 }
 
-function access(tags: OsmFeature["properties"]): Access {
+/** OSM rarely says who may play, so a missing or unclear tag means "not known yet", not "public". */
+function access(tags: OsmFeature["properties"]): Access | undefined {
   const a = str(tags.access)?.toLowerCase();
   if (a === "private" || a === "members" || a === "no") return "members-only";
   if (a === "customers" || a === "permissive" || a === "destination") return "members-guests";
-  return "public";
+  if (a === "yes" || a === "public") return "public";
+  return undefined;
+}
+
+/** Holes from "holes"/"golf:holes", or from OSM's usual golf:course=18_hole style. */
+function holes(tags: OsmFeature["properties"]): number | undefined {
+  return int(tags.holes) ?? int(tags["golf:holes"]) ?? int(str(tags["golf:course"])?.match(/^(\d+)_hole$/)?.[1]);
 }
 
 function address(tags: OsmFeature["properties"]): string {
@@ -134,7 +141,7 @@ export function osmToCourse(f: OsmFeature, where: Region, hotels: Hotel[] = []):
     address: address(tags),
     lat: point.lat,
     lng: point.lng,
-    holes: int(tags.holes) ?? int(tags["golf:holes"]),
+    holes: holes(tags),
     par: int(tags.par) ?? int(tags["golf:par"]),
     price: null,
     access: access(tags),

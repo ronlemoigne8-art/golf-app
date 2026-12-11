@@ -22,7 +22,8 @@ export interface Course {
   difficulty?: Difficulty;
   /** Green fee range in local currency; null when there is no public price. */
   price: { from: number; to: number; currency: string } | null;
-  access: Access;
+  /** Missing when the source doesn't say whether visitors can play. */
+  access?: Access;
   /** Missing when nobody has told us yet. */
   clubRental?: { available: boolean; price?: string };
   /** Months (1-12) the course is normally open. */

@@ -41,7 +41,7 @@ function normalize(s: string): string {
   return s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 }
 
-function needsMembership(access: Access): boolean {
+function needsMembership(access?: Access): boolean {
   return access === "members-only";
 }
 
